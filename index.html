@@ -3,122 +3,335 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Redi Mema | Web Developer</title>
-  <meta name="description" content="Redi Mema - Web Developer. Building modern websites and full-stack apps." />
+  <title>Redi Mema · Web Developer</title>
+  <meta name="description" content="Redi Mema is a web developer working with Python, Django and JavaScript, building practical software for real businesses." />
+  <meta name="author" content="Redi Mema" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f3efe6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#12110e" media="(prefers-color-scheme: dark)" />
+  <link rel="canonical" href="https://buildwithredi.netlify.app/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://buildwithredi.netlify.app/" />
+  <meta property="og:title" content="Redi Mema · Web Developer" />
+  <meta property="og:description" content="Python, Django and JavaScript. Practical software for real businesses." />
+  <meta property="og:image" content="https://buildwithredi.netlify.app/img/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Redi Mema, web developer: software people rely on." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="fonts/gloock-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
+
+  <script>
+    // Apply the saved theme before first paint so there is no flash.
+    document.documentElement.classList.add("js");
+    try {
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <header class="header" id="home">
-    <nav class="nav">
-      <div class="logo">Redi</div>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="wordmark" href="#top" aria-label="Redi Mema, back to top">Redi Mema<span class="wordmark__dot" aria-hidden="true">.</span></a>
 
-    <div class="hero">
-      <h1>Hi, I’m Redi</h1>
-<p>
-  Web Developer focused on building clean, responsive interfaces 
-  and scalable backend systems using Django and modern JavaScript.
-</p>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-      <div class="hero-cta">
-  <a class="btn" href="#projects">View Projects</a>
-  <a class="btn btn-outline" href="#contact">Contact Me</a>
-  <a class="btn btn-outline" href="https://github.com/redi7334" target="_blank" rel="noreferrer">
-    GitHub
-  </a>
-</div>
+      <button class="theme-toggle" type="button" aria-label="Switch colour theme">
+        <span class="theme-toggle__icon" aria-hidden="true"></span>
+      </button>
     </div>
   </header>
 
-  <main class="main">
-    <section class="intro" id="about">
-      <h2>About Me</h2>
-      <p>
-        I build clean, responsive websites and I’m currently leveling up with Django REST APIs + React.
-        I care about good UI, clean code, and real-world projects.
-      </p>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero wrap" id="top">
+      <p style="--d:0ms" class="eyebrow rise">Web developer &nbsp;/&nbsp; Python · Django · JavaScript</p>
 
-      <div class="badges">
-        <span class="badge">HTML</span>
-        <span class="badge">CSS</span>
-        <span class="badge">JavaScript</span>
-        <span class="badge">Python</span>
-        <span class="badge">Django</span>
-        <span class="badge">PostgreSQL</span>
-        <span class="badge">Docker</span>
+      <h1 style="--d:90ms" class="hero__title rise">
+        I turn manual, messy workflows into <em>software people rely on.</em>
+      </h1>
+
+      <div class="hero__grid">
+        <p style="--d:180ms" class="hero__lede rise">
+          I'm Redi, a web developer working across the stack. I build clean interfaces and dependable
+          Django back ends. Most recently I built an ordering and customer-retention system for a coffee
+          distributor with 300+ business customers.
+        </p>
+
+        <dl style="--d:270ms" class="hero__facts rise">
+          <div>
+            <dt>Now</dt>
+            <dd>Building a React dashboard on top of my Django REST API</dd>
+          </div>
+          <div>
+            <dt>Stack</dt>
+            <dd>Django, DRF, PostgreSQL, JavaScript, React</dd>
+          </div>
+          <div>
+            <dt>Code</dt>
+            <dd><a href="https://github.com/redi7334" target="_blank" rel="noreferrer">github.com/redi7334</a></dd>
+          </div>
+        </dl>
+      </div>
+
+      <div style="--d:360ms" class="hero__cta rise">
+        <a class="btn btn--solid" href="#work">See selected work <span aria-hidden="true">↓</span></a>
+        <a class="btn btn--line" href="#contact">Get in touch</a>
       </div>
     </section>
 
-    <section class="projects" id="projects">
-      <h2>Projects</h2>
+    <!-- Work -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <span class="section__num">01</span>
+          <h2 class="section__title" id="work-title">Selected work</h2>
+          <p class="section__note">Three projects, from a production system to a research thesis.</p>
+        </header>
 
-      <div class="project-grid">
-        <article class="project-card">
-          <h3>Expense Tracker API (Django REST)</h3>
-          <p>
-            REST API for tracking income/expenses with categories + analytics endpoints.
-            Docker + Postgres ready.
-          </p>
-          <div class="project-links">
-            <a class="btn" href="https://github.com/redi7334/Expense-tracker-api" target="_blank" rel="noreferrer">Code</a>
-            <a class="btn btn-outline is-disabled" href="#" aria-disabled="true" tabindex="-1">Live (soon)</a>
+        <!-- Covim Orders -->
+        <article class="case case--feature reveal">
+          <div class="case__meta">
+            <span class="tag tag--accent">Client project</span>
+            <span class="tag">Deployed</span>
+          </div>
+
+          <div class="case__body">
+            <div class="case__text">
+              <h3 class="case__title">Covim Orders</h3>
+              <p class="case__kicker">Ordering &amp; customer-retention system for Covim Coffee Company, Albania</p>
+
+              <p>
+                The distributor serves 300+ bars and offices, most of them on a free coffee machine in exchange
+                for a monthly minimum order. Orders lived in a notebook and a notes app, so nobody noticed when a
+                customer quietly stopped ordering until they were already lost.
+              </p>
+              <p>
+                I replaced that with a Django system that makes the data proactive: a daily
+                <strong>"customers to call"</strong> list driven by two churn rules, a phone-first order form for staff,
+                and a customer portal where clients reorder in one tap at their own prices.
+              </p>
+
+              <ul class="case__points">
+                <li><span>Churn alerts</span> No order in a month, or a drop to ≤ 50% of the 3-month average</li>
+                <li><span>Pricing</span> Per-customer prices, frozen on every order so history never changes</li>
+                <li><span>Quality</span> 60+ automated tests run by GitHub Actions on every push</li>
+              </ul>
+
+              <p class="stack">Python 3.13 · Django 5.2 · SQLite · Vanilla JS · GitHub Actions · PythonAnywhere</p>
+
+              <div class="case__links">
+                <a class="link-arrow" href="https://github.com/redi7334/covim_system" target="_blank" rel="noreferrer">Read the code &amp; case notes</a>
+              </div>
+            </div>
+
+            <figure class="case__visual phones" aria-label="Screenshots of the Covim customer portal and staff order form">
+              <img class="phone phone--a" src="img/covim-portal-history.jpg" width="546" height="1182" loading="lazy" decoding="async"
+                   alt="Customer portal: order history with confirmed and paid statuses" />
+              <img class="phone phone--b" src="img/covim-portal-order.jpg" width="546" height="1182" loading="lazy" decoding="async"
+                   alt="Customer portal: one-tap reorder and product list with the customer's own prices" />
+              <img class="phone phone--c" src="img/covim-staff-order-form.jpg" width="546" height="1182" loading="lazy" decoding="async"
+                   alt="Staff phone order form with customer search and quantity steppers" />
+              <figcaption>Customer portal and staff order form, in Albanian for the team that uses it daily.</figcaption>
+            </figure>
           </div>
         </article>
 
-        <article class="project-card">
-          <h3>Portfolio Website</h3>
-          <p>Responsive portfolio site built with HTML, CSS, and JavaScript.</p>
-          <div class="project-links">
-            <a class="btn" href="https://buildwithredi.netlify.app" target="_blank" rel="noreferrer">Live</a>
-            <a class="btn btn-outline" href="https://github.com/redi7334/redi-portfolio" target="_blank" rel="noreferrer">Code</a>
-          </div>
-        </article>
+        <div class="case-pair">
+          <!-- People Counter -->
+          <article class="case reveal">
+            <div class="case__meta">
+              <span class="tag tag--accent">Bachelor thesis</span>
+              <span class="tag">Computer vision</span>
+            </div>
+            <h3 class="case__title">People Counter</h3>
+            <p class="case__kicker">Counting unique people in a video with AI</p>
+            <p>
+              Detects people in every frame with YOLOv8, follows each one with ByteTrack so they keep a stable ID,
+              and counts how many <em>different</em> people appeared. Nobody gets counted twice. Built for my
+              Business Informatics bachelor thesis, with a Streamlit interface.
+            </p>
 
-        <article class="project-card">
-          <h3>Full-Stack App (Coming Soon)</h3>
-          <p>Next: React dashboard + auth + database + charts (real deployment).</p>
-          <div class="project-links">
-            <a class="btn is-disabled" href="#" aria-disabled="true" tabindex="-1">Live (soon)</a>
-            <a class="btn btn-outline is-disabled" href="#" aria-disabled="true" tabindex="-1"git>Code (soon)</a>
-          </div>
-        </article>
+            <ol class="pipeline" aria-label="Processing pipeline">
+              <li><span class="pipeline__step">Read</span><span class="pipeline__tool">OpenCV</span></li>
+              <li><span class="pipeline__step">Detect</span><span class="pipeline__tool">YOLOv8</span></li>
+              <li><span class="pipeline__step">Track</span><span class="pipeline__tool">ByteTrack</span></li>
+              <li><span class="pipeline__step">Count</span><span class="pipeline__tool">Unique IDs</span></li>
+            </ol>
+
+            <p class="stack">Python · YOLOv8 · ByteTrack · OpenCV · Streamlit</p>
+            <div class="case__links">
+              <a class="link-arrow" href="https://github.com/redi7334/Using-AI-for-counting-people-in-a-video" target="_blank" rel="noreferrer">View code</a>
+            </div>
+          </article>
+
+          <!-- Expense Tracker API -->
+          <article class="case reveal">
+            <div class="case__meta">
+              <span class="tag tag--accent">REST API</span>
+              <span class="tag">Back end</span>
+            </div>
+            <h3 class="case__title">Expense Tracker API</h3>
+            <p class="case__kicker">Income &amp; expense tracking with analytics endpoints</p>
+            <p>
+              A Django REST Framework API with categories, transactions and three analytics endpoints:
+              totals with date filters, spending by category and monthly trends. It runs on Docker and PostgreSQL,
+              includes a pandas CSV export command, and has tests for every analytics endpoint.
+            </p>
+
+            <pre class="endpoints" aria-label="Example endpoints"><code><span class="m">GET</span> /api/transactions/
+<span class="m">GET</span> /api/analytics/summary/<span class="q">?from=…&amp;to=…</span>
+<span class="m">GET</span> /api/analytics/by-category/<span class="q">?type=expense</span>
+<span class="m">GET</span> /api/analytics/monthly/<span class="q">?year=2026</span></code></pre>
+
+            <p class="stack">Django REST Framework · PostgreSQL · Docker · pandas</p>
+            <div class="case__links">
+              <a class="link-arrow" href="https://github.com/redi7334/Expense-tracker-api" target="_blank" rel="noreferrer">View code</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- More -->
+        <div class="more reveal">
+          <h3 class="more__title">Also on GitHub</h3>
+          <ul class="more__list">
+            <li>
+              <a href="https://github.com/redi7334/expense-tracker-dashboard" target="_blank" rel="noreferrer">
+                <span class="more__name">Expense Tracker Dashboard</span>
+                <span class="more__desc">React front end for the API above, with login and sign-up; charts are next</span>
+                <span class="more__stack">React · Vite · <em>In progress</em></span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/redi7334/Football-match-ticket-booking-system" target="_blank" rel="noreferrer">
+                <span class="more__name">Football Ticket Booking</span>
+                <span class="more__desc">Match ticket booking web app in plain Java, no framework</span>
+                <span class="more__stack">Java · Docker</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/redi7334/redi-portfolio" target="_blank" rel="noreferrer">
+                <span class="more__name">This website</span>
+                <span class="more__desc">Hand-built, no framework, self-hosted type, light &amp; dark themes</span>
+                <span class="more__stack">HTML · CSS · JavaScript</span>
+              </a>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
-    <section class="contact" id="contact">
-      <h2>Contact</h2>
-      <p>If you want to work together, send me a message.</p>
+    <!-- About -->
+    <section class="section section--about" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <span class="section__num">02</span>
+          <h2 class="section__title" id="about-title">About</h2>
+        </header>
 
-      <form class="contact-form">
-        <label>
-          Your Name
-          <input type="text" name="name" required />
-        </label>
+        <div class="about">
+          <div class="about__text reveal">
+            <p class="about__lead">
+              I care about software that earns its place in someone's day: fast to use, hard to break, and
+              built around how people actually work.
+            </p>
+            <p>
+              My background is in Business Informatics, so I usually start with the business problem before the
+              code. I work mainly in Python and Django on the back end, and HTML, CSS and JavaScript on the front
+              end. Right now I'm going deeper into Django REST APIs and React.
+            </p>
+            <p>
+              I like clear data models, tests that cover the edge cases, and interfaces that need no manual.
+            </p>
+          </div>
 
-        <label>
-          Email
-          <input type="email" name="email" required />
-        </label>
+          <dl class="toolkit reveal" aria-label="Toolkit">
+            <div class="toolkit__group">
+              <dt>Back end</dt>
+              <dd>Python</dd><dd>Django</dd><dd>Django REST Framework</dd><dd>Java</dd>
+            </div>
+            <div class="toolkit__group">
+              <dt>Front end</dt>
+              <dd>HTML</dd><dd>CSS</dd><dd>JavaScript</dd><dd>React <small>learning</small></dd>
+            </div>
+            <div class="toolkit__group">
+              <dt>Data</dt>
+              <dd>PostgreSQL</dd><dd>SQLite</dd><dd>pandas</dd><dd>OpenCV · YOLOv8</dd>
+            </div>
+            <div class="toolkit__group">
+              <dt>Shipping</dt>
+              <dd>Git &amp; GitHub</dd><dd>GitHub Actions</dd><dd>Docker</dd><dd>Netlify · PythonAnywhere</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
 
-        <label>
-          Message
-          <textarea name="message" rows="5" required></textarea>
-        </label>
+    <!-- Contact -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <header class="section__head reveal">
+          <span class="section__num">03</span>
+          <h2 class="section__title" id="contact-title">Contact</h2>
+        </header>
 
-        <button class="btn" type="submit">Send</button>
-      </form>
+        <div class="contact">
+          <div class="contact__intro reveal">
+            <p class="contact__big">Have a project or a role in mind? <em>Let's talk.</em></p>
+            <p>Send a message and I'll get back to you. You can also find all my code on
+              <a href="https://github.com/redi7334" target="_blank" rel="noreferrer">GitHub</a>.</p>
+          </div>
+
+          <form class="contact-form reveal" name="contact" method="POST" action="/thanks.html"
+                data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contact" />
+            <p class="visually-hidden">
+              <label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+            </p>
+
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" name="name" autocomplete="name" required />
+            </div>
+
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" name="email" autocomplete="email" required />
+            </div>
+
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="5" required></textarea>
+            </div>
+
+            <div class="contact-form__foot">
+              <button class="btn btn--solid" type="submit">Send message <span aria-hidden="true">→</span></button>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
-    © <span id="year"></span> Redi Mema. Built with ❤️ and JavaScript.
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <p>© <span id="year">2026</span> Redi Mema</p>
+      <p class="colophon">Set in Gloock, Schibsted Grotesk &amp; Martian Mono</p>
+      <a href="#top" class="to-top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
   </footer>
 
   <script src="js/main.js"></script>
